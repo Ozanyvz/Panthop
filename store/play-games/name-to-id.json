@@ -1,0 +1,162 @@
+{
+  "ms_25": {
+    "en": "First 25",
+    "tr": "İlk 25",
+    "points": 5
+  },
+  "ms_50": {
+    "en": "First 50",
+    "tr": "İlk 50",
+    "points": 10
+  },
+  "ms_100": {
+    "en": "First 100",
+    "tr": "İlk 100",
+    "points": 15
+  },
+  "ms_200": {
+    "en": "First 200",
+    "tr": "İlk 200",
+    "points": 20
+  },
+  "ms_350": {
+    "en": "First 350",
+    "tr": "İlk 350",
+    "points": 25
+  },
+  "ms_500": {
+    "en": "First 500",
+    "tr": "İlk 500",
+    "points": 35
+  },
+  "ms_750": {
+    "en": "First 750",
+    "tr": "İlk 750",
+    "points": 45
+  },
+  "ms_1000": {
+    "en": "First 1000",
+    "tr": "İlk 1000",
+    "points": 60
+  },
+  "smash_10": {
+    "en": "10 Obstacles",
+    "tr": "10 Engel",
+    "points": 5
+  },
+  "smash_30": {
+    "en": "30 Obstacles",
+    "tr": "30 Engel",
+    "points": 10
+  },
+  "smash_75": {
+    "en": "75 Obstacles",
+    "tr": "75 Engel",
+    "points": 15
+  },
+  "smash_150": {
+    "en": "150 Obstacles",
+    "tr": "150 Engel",
+    "points": 25
+  },
+  "smash_300": {
+    "en": "300 Obstacles",
+    "tr": "300 Engel",
+    "points": 35
+  },
+  "smash_600": {
+    "en": "600 Obstacles",
+    "tr": "600 Engel",
+    "points": 50
+  },
+  "runs_5": {
+    "en": "5 Runs",
+    "tr": "5 Tur",
+    "points": 5
+  },
+  "runs_25": {
+    "en": "25 Runs",
+    "tr": "25 Tur",
+    "points": 15
+  },
+  "runs_100": {
+    "en": "100 Runs",
+    "tr": "100 Tur",
+    "points": 30
+  },
+  "runs_500": {
+    "en": "500 Runs",
+    "tr": "500 Tur",
+    "points": 60
+  },
+  "jumps_50": {
+    "en": "50 Jumps",
+    "tr": "50 Zıplama",
+    "points": 5
+  },
+  "jumps_250": {
+    "en": "250 Jumps",
+    "tr": "250 Zıplama",
+    "points": 10
+  },
+  "jumps_1000": {
+    "en": "1000 Jumps",
+    "tr": "1000 Zıplama",
+    "points": 25
+  },
+  "jumps_5000": {
+    "en": "5000 Jumps",
+    "tr": "5000 Zıplama",
+    "points": 50
+  },
+  "time_600": {
+    "en": "10m Played",
+    "tr": "10dk Oyun Süresi",
+    "points": 5
+  },
+  "time_1800": {
+    "en": "30m Played",
+    "tr": "30dk Oyun Süresi",
+    "points": 10
+  },
+  "time_3600": {
+    "en": "1h Played",
+    "tr": "1sa Oyun Süresi",
+    "points": 15
+  },
+  "time_10800": {
+    "en": "3h Played",
+    "tr": "3sa Oyun Süresi",
+    "points": 30
+  },
+  "time_36000": {
+    "en": "10h Played",
+    "tr": "10sa Oyun Süresi",
+    "points": 60
+  },
+  "runtime_30": {
+    "en": "30s Survived",
+    "tr": "30sn Hayatta Kalma",
+    "points": 10
+  },
+  "runtime_60": {
+    "en": "1m Survived",
+    "tr": "1dk Hayatta Kalma",
+    "points": 15
+  },
+  "runtime_120": {
+    "en": "2m Survived",
+    "tr": "2dk Hayatta Kalma",
+    "points": 30
+  },
+  "runtime_300": {
+    "en": "5m Survived",
+    "tr": "5dk Hayatta Kalma",
+    "points": 50
+  },
+  "musician": {
+    "en": "Musician",
+    "tr": "Müzisyen",
+    "points": 30
+  }
+}

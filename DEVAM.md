@@ -1,4 +1,12 @@
-# Devam notu — 19 Eylül 2026
+# Devam notu — 9 Ekim 2026
+
+> **9 Ekim güncellemesi:** Kapalı test bitti, **Google Play üretim erişimi verildi.**
+> Üretime çıkmadan önce Play Games başarımları kuruluyor. Hazırlık tamam, adım adım
+> rehber: [store/play-games/KURULUM.md](store/play-games/KURULUM.md). 32 başarım
+> tek bir ZIP ile içe aktarılıyor, ID'ler `node tools/apply-play-ids.mjs` ile
+> koda işleniyor. Bu adım `AndroidManifest`'e eksik olan Play Games `APP_ID`
+> satırını da ekliyor. Sonra versionCode 4 → dahili test → üretim.
+> Aşağıdaki 19 Eylül notları geçmiş kayıt olarak duruyor.
 
 Yayın sürecinin ortasında oturum değiştirmek için yazıldı. Yeni bir sohbete
 başlarken bu dosyayı okut; nerede kaldığımızı, hangi kararların verildiğini ve

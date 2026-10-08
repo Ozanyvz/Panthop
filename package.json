@@ -10,6 +10,7 @@
     "icons:svg": "node tools/gen-icons.mjs",
     "store:gfx": "node tools/make-store-graphics.mjs",
     "store:achievements": "node tools/make-achievement-icons.mjs",
+    "store:achievements:play": "node tools/make-achievement-import.mjs",
     "build": "node tools/gen-icons.mjs && node tools/build.mjs",
     "cap:add:android": "npm run build && cap add android",
     "cap:add:ios": "npm run build && cap add ios",
