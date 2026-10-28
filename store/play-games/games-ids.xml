@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--Google Play game services IDs. Save this file as res/values/games-ids.xml in your project.-->
+<resources>
+  <!--app_id-->
+  <string name="app_id" translatable="false">891380815894</string>
+  <!--package_name-->
+  <string name="package_name" translatable="false">com.simpleonetap.panthop</string>
+  <!--achievement First 25-->
+  <string name="achievement_first_25" translatable="false">CgkIlrC_0_gZEAIQAQ</string>
+  <!--achievement First 50-->
+  <string name="achievement_first_50" translatable="false">CgkIlrC_0_gZEAIQHw</string>
+  <!--achievement First 100-->
+  <string name="achievement_first_100" translatable="false">CgkIlrC_0_gZEAIQFw</string>
+  <!--achievement First 200-->
+  <string name="achievement_first_200" translatable="false">CgkIlrC_0_gZEAIQFQ</string>
+  <!--achievement First 350-->
+  <string name="achievement_first_350" translatable="false">CgkIlrC_0_gZEAIQIA</string>
+  <!--achievement First 500-->
+  <string name="achievement_first_500" translatable="false">CgkIlrC_0_gZEAIQEg</string>
+  <!--achievement First 750-->
+  <string name="achievement_first_750" translatable="false">CgkIlrC_0_gZEAIQAw</string>
+  <!--achievement First 1000-->
+  <string name="achievement_first_1000" translatable="false">CgkIlrC_0_gZEAIQBw</string>
+  <!--achievement 10 Obstacles-->
+  <string name="achievement_10_obstacles" translatable="false">CgkIlrC_0_gZEAIQFg</string>
+  <!--achievement 30 Obstacles-->
+  <string name="achievement_30_obstacles" translatable="false">CgkIlrC_0_gZEAIQBg</string>
+  <!--achievement 75 Obstacles-->
+  <string name="achievement_75_obstacles" translatable="false">CgkIlrC_0_gZEAIQBA</string>
+  <!--achievement 150 Obstacles-->
+  <string name="achievement_150_obstacles" translatable="false">CgkIlrC_0_gZEAIQGw</string>
+  <!--achievement 300 Obstacles-->
+  <string name="achievement_300_obstacles" translatable="false">CgkIlrC_0_gZEAIQDQ</string>
+  <!--achievement 600 Obstacles-->
+  <string name="achievement_600_obstacles" translatable="false">CgkIlrC_0_gZEAIQCQ</string>
+  <!--achievement 5 Runs-->
+  <string name="achievement_5_runs" translatable="false">CgkIlrC_0_gZEAIQGg</string>
+  <!--achievement 25 Runs-->
+  <string name="achievement_25_runs" translatable="false">CgkIlrC_0_gZEAIQHQ</string>
+  <!--achievement 100 Runs-->
+  <string name="achievement_100_runs" translatable="false">CgkIlrC_0_gZEAIQEQ</string>
+  <!--achievement 500 Runs-->
+  <string name="achievement_500_runs" translatable="false">CgkIlrC_0_gZEAIQGQ</string>
+  <!--achievement 50 Jumps-->
+  <string name="achievement_50_jumps" translatable="false">CgkIlrC_0_gZEAIQCg</string>
+  <!--achievement 250 Jumps-->
+  <string name="achievement_250_jumps" translatable="false">CgkIlrC_0_gZEAIQDg</string>
+  <!--achievement 1000 Jumps-->
+  <string name="achievement_1000_jumps" translatable="false">CgkIlrC_0_gZEAIQCw</string>
+  <!--achievement 5000 Jumps-->
+  <string name="achievement_5000_jumps" translatable="false">CgkIlrC_0_gZEAIQHA</string>
+  <!--achievement 10m Played-->
+  <string name="achievement_10m_played" translatable="false">CgkIlrC_0_gZEAIQCA</string>
+  <!--achievement 30m Played-->
+  <string name="achievement_30m_played" translatable="false">CgkIlrC_0_gZEAIQEw</string>
+  <!--achievement 1h Played-->
+  <string name="achievement_1h_played" translatable="false">CgkIlrC_0_gZEAIQFA</string>
+  <!--achievement 3h Played-->
+  <string name="achievement_3h_played" translatable="false">CgkIlrC_0_gZEAIQDw</string>
+  <!--achievement 10h Played-->
+  <string name="achievement_10h_played" translatable="false">CgkIlrC_0_gZEAIQAg</string>
+  <!--achievement 30s Survived-->
+  <string name="achievement_30s_survived" translatable="false">CgkIlrC_0_gZEAIQHg</string>
+  <!--achievement 1m Survived-->
+  <string name="achievement_1m_survived" translatable="false">CgkIlrC_0_gZEAIQEA</string>
+  <!--achievement 2m Survived-->
+  <string name="achievement_2m_survived" translatable="false">CgkIlrC_0_gZEAIQGA</string>
+  <!--achievement 5m Survived-->
+  <string name="achievement_5m_survived" translatable="false">CgkIlrC_0_gZEAIQBQ</string>
+  <!--achievement Musician-->
+  <string name="achievement_musician" translatable="false">CgkIlrC_0_gZEAIQDA</string>
+</resources>

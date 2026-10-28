@@ -1,5 +1,12 @@
 # Devam notu — 9 Ekim 2026
 
+> **28 Ekim (akşam):** Play Games projesi kuruldu (proje kimliği `891380815894`,
+> OAuth "In production", Android kimlik bilgisi Play imzalama SHA-1'i `66:EB:63:…`
+> ile). 32 başarım `-en.zip` ile içe aktarıldı (önce projeye Türkçe dili
+> eklenmesi gerekti). ID'ler koda işlendi, **1.0.1 (versionCode 4) AAB derlendi**.
+> Sıra: dahili test → telefonda giriş + başarım denemesi → Play Games projesini
+> yayınla → üretim.
+>
 > **28 Ekim güncellemesi:** v3 (`1.0`, kapalı testteki AAB) **üretime gönderildi**:
 > 177 ülke + dünyanın geri kalanı, %100 kullanıma sunma, yönetilen yayınlama
 > kapalı (onay gelince kendiliğinden yayına girer). Play Games başarımları bu
