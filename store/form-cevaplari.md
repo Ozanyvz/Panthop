@@ -71,6 +71,13 @@ Dürüst cevaplar:
 
 Beklenen sonuç: PEGI 3 / ESRB Everyone civarı.
 
+**Sonuç (28 Ekim 2026, IARC Live Rating Notice):** derecelendirmeler yayında.
+Global Rating ID: `74c72317-a164-8b1b-8240-3fb4f6426593`. IARC'yi kullanan
+başka bir mağaza (ör. Microsoft Store) bu ID'yi isterse aynısı verilir. App
+Store IARC kullanmıyor, oradaki anket ayrı. İçerik değişirse (sohbet, satın
+alma, yeni şiddet türü) anket yeniden doldurulmalı; Play Games başarımları
+içeriği değiştirmez.
+
 ### Uygulama içeriği → Devlet uygulaması / finans / sağlık
 - Hepsi **Hayır**
 
