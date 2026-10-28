@@ -7,6 +7,16 @@
 > Sıra: dahili test → telefonda giriş + başarım denemesi → Play Games projesini
 > yayınla → üretim.
 >
+> **Açık sorun (28 Ekim, ~18:00):** 1.0.1 dahili testten (Play imzalı) yüklendi
+> ama Play Games her açılışta hesap seçtiriyor, giriş tutmuyor, başarım
+> gitmiyor. İmza ve hesap doğru; en olası sebep OAuth istemcisinin henüz
+> yayılmaması (o gün ~17:00'de oluşturuldu). **29 Ekim'de tekrar denenecek.**
+> Düzelmezse: telefonu USB ile bağla, `adb logcat | grep -i "games\|signin"`
+> ile hata koduna bak (10 = SHA-1/paket uyuşmazlığı, 4 = hesap test
+> listesinde değil). **Play Games projesini ve 1.0.1 üretimini bu çözülmeden
+> yayınlama.** Play Store'daki "Google Play başarıları – Acemi" kartı Play'in
+> kendi oynama ödülü, bizim başarımlar değil.
+>
 > **28 Ekim güncellemesi:** v3 (`1.0`, kapalı testteki AAB) **üretime gönderildi**:
 > 177 ülke + dünyanın geri kalanı, %100 kullanıma sunma, yönetilen yayınlama
 > kapalı (onay gelince kendiliğinden yayına girer). Play Games başarımları bu
