@@ -136,6 +136,10 @@ for (const def of ['en', 'tr']) {
     ...rows.map(r => ({ name: icons[r.id], data: readFileSync(`${iconDir}/${icons[r.id]}`) })),
   ];
   writeFileSync(`${outDir}/panthop-achievements-${def}.zip`, zip(entries));
+  // Fallback without translations: the import rejects a locale the Play Games
+  // project has not added yet (Properties -> add the language first).
+  writeFileSync(`${outDir}/panthop-achievements-${def}-nolocale.zip`,
+    zip(entries.filter(e => e.name !== 'AchievementsLocalizations.csv')));
 }
 
 /* Lookup table for after the import: Play Console names -> local id. Used to

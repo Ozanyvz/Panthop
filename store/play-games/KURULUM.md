@@ -52,6 +52,12 @@ Aynı Yapılandırma sayfasında → **Kimlik bilgisi ekle → Android**
 
 Hata çıkarsa ekran görüntüsünü at; ZIP'i düzeltip yeniden üretirim.
 
+> **"Yerel ayar desteklenmiyor" hatası (28 Ekim'de yaşandı):** Play Games
+> projesine Türkçe dili eklenmemişse çeviri dosyası reddediliyor. Önce
+> Yapılandırma → Özellikler → çevirilere **Türkçe (tr-TR)** ekle, sonra aynı
+> ZIP'i yükle. Olmazsa `-nolocale.zip` çevirisiz yükler; Türkçe metinler
+> sonradan elle girilir (`name-to-id.json`'da hepsi var).
+
 > Yayınlandıktan sonra **Gizli/Görünür** ve **artımlı/standart** türü
 > değiştirilemiyor. Hepsi standart (tek seferde açılan); oyun ilerlemeyi zaten
 > kendisi sayıyor.
