@@ -1,5 +1,11 @@
 # Devam notu — 9 Ekim 2026
 
+> **28 Ekim güncellemesi:** v3 (`1.0`, kapalı testteki AAB) **üretime gönderildi**:
+> 177 ülke + dünyanın geri kalanı, %100 kullanıma sunma, yönetilen yayınlama
+> kapalı (onay gelince kendiliğinden yayına girer). Play Games başarımları bu
+> sürümde yok; 1.0.1 ile eklenecek (aşağıdaki 9 Ekim notu). PC form faktörü
+> açık bırakıldı. Yayından sonra AdMob → uygulamayı mağazaya bağla.
+>
 > **9 Ekim güncellemesi:** Kapalı test bitti, **Google Play üretim erişimi verildi.**
 > Üretime çıkmadan önce Play Games başarımları kuruluyor. Hazırlık tamam, adım adım
 > rehber: [store/play-games/KURULUM.md](store/play-games/KURULUM.md). 32 başarım
