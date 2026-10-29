@@ -250,6 +250,7 @@ ID'leri koda gir. (İstemezsen bu adımı atla — oyun yerel başarımlarla sor
 - [ ] **Gizlilik politikası URL'si** gir (2. bölüm)
 - [ ] **Data safety** formu: "reklam kimliği toplanır, üçüncü tarafla (AdMob) paylaşılır" işaretle
 - [ ] İçerik derecelendirme anketi, hedef kitle (yaş), reklam içerir = **Evet**
+- [ ] **Trader (tüccar) beyanı** — Kasım 2026'dan itibaren zorunlu: Play Console → Ayarlar → Geliştirici hesabı (AdMob geliri → muhtemelen "trader")
 - [ ] AAB'yi **Internal testing** track'ine yükle → kendi cihazında test et
 - [ ] Sorun yoksa **Production**'a gönder → inceleme (genelde birkaç saat – birkaç gün)
 

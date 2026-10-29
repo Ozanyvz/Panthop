@@ -136,6 +136,14 @@ Kayıt olarak duruyor, hepsi düzeltildi:
 - [ ] 14 gün sonra üretim erişimi başvurusu
 - [ ] Türkçe mağaza girişi (metin + `store/play/tr/` görselleri + `/panthop/gizlilik`)
 - [ ] PC'de Play Games form faktörü kararı
+- [ ] **Trader (tüccar) beyanı** — Kasım 2026'dan itibaren zorunlu (29 Ekim
+  politika e-postası). Play Console → Ayarlar → Geliştirici hesabı. AdMob
+  geliri olduğu için muhtemelen "trader"; AB mağaza sayfasında iletişim
+  bilgisi görünebilir
+- [ ] **Şubat 2027 kalite eşikleri** (bellek / kod optimizasyonu) — zamanı
+  gelince Play Console → Android vitals'ta bellek uyarısı var mı bak
+  (WebView + three.js). Aynı e-postadaki diğer maddeler bizi etkilemiyor:
+  sadece `INTERNET` + `VIBRATE` izni, IAP/abonelik yok, targetSdk 36
 
 ### Kullanıcıda (AdMob)
 - [ ] **Yayından sonra** AdMob uygulamasını Play kaydına bağla → `app-ads.txt`
