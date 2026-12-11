@@ -7,16 +7,15 @@
 > (merchant hesabı) gerekmiyor** — IAP yok.
 >
 > **Alan adı geçişi (11 Aralık 2026): aldros.site → aldros.net** (GoDaddy, 5
-> yıl). Kod + notlar + site deposu güncellendi (Aldros-art `abfea76`, henüz
-> push edilmedi). **aldros.site'ı en az 1 yıl bırakma** — v1.0'ın içinde eski
-> gizlilik linki gömülü, netlify.toml onu 301 ile yeniye yönlendiriyor.
-> Sıra: (1) Netlify'a aldros.net ekle + GoDaddy DNS + HTTPS, aldros.site
-> alias kalsın → (2) Aldros-art push → (3) yeni adreslerin ve
-> `aldros.net/app-ads.txt`'nin açıldığını doğrula → (4) Play: gizlilik URL'si,
-> mağaza iletişim web sitesi, veri güvenliği silme URL'si (girildiyse) →
-> (5) AdMob: GDPR + ABD mesajlarındaki gizlilik URL'si, app-ads.txt yeniden
-> doğrula → (6) Google Cloud OAuth markalama (girildiyse) → (7) oyun 1.0.1
-> ile yeni URL'ler yayına girer. `climb.aldros.site` (ClimPub) taşınmadı.
+> yıl). **Bitti:** aldros.net Netlify'da ana domain (Netlify DNS, HTTPS),
+> aldros.site + www 301 ile yeniye yönleniyor; Play gizlilik URL'si + mağaza
+> web sitesi, AdMob mesaj URL'leri (iOS uygulaması da eklendi), Panthop OAuth
+> markalaması güncellendi; app-ads.txt doğrulanmış (AdMob yeni adresi
+> Play'den kendisi çekecek). ClimPub da `climb.aldros.net`'e taşındı
+> (Railway + Netlify DNS CNAME, Google girişi origin'i eklendi, eski adres
+> server.js'te 301). **Kalan:** oyun içi yeni URL'ler 1.0.1 ile yayına
+> girecek; **aldros.site'ı en az 1 yıl yenile** — v1.0'ın içinde eski
+> gizlilik linki gömülü.
 >
 > **28 Ekim (akşam):** Play Games projesi kuruldu (proje kimliği `891380815894`,
 > OAuth "In production", Android kimlik bilgisi Play imzalama SHA-1'i `66:EB:63:…`
