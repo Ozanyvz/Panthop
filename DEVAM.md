@@ -1,5 +1,11 @@
 # Devam notu — 9 Ekim 2026
 
+> **11 Aralık 2026:** v1.0 üretimde yayında (Play Console'da "Üretim: 1
+> uygulama"). Tüccar beyanı tamamlandı, uygulama içeriği değişikliği
+> incelemeye gitti. Sıradaki: 1.0.1 Play Games giriş sorununu yeniden test
+> et, AdMob'u Play kaydına bağla. **"Google Play ile para kazanın → Başla"
+> (merchant hesabı) gerekmiyor** — IAP yok.
+>
 > **28 Ekim (akşam):** Play Games projesi kuruldu (proje kimliği `891380815894`,
 > OAuth "In production", Android kimlik bilgisi Play imzalama SHA-1'i `66:EB:63:…`
 > ile). 32 başarım `-en.zip` ile içe aktarıldı (önce projeye Türkçe dili
@@ -136,10 +142,11 @@ Kayıt olarak duruyor, hepsi düzeltildi:
 - [ ] 14 gün sonra üretim erişimi başvurusu
 - [ ] Türkçe mağaza girişi (metin + `store/play/tr/` görselleri + `/panthop/gizlilik`)
 - [ ] PC'de Play Games form faktörü kararı
-- [ ] **Trader (tüccar) beyanı** — Kasım 2026'dan itibaren zorunlu (29 Ekim
-  politika e-postası). Play Console → Ayarlar → Geliştirici hesabı. AdMob
-  geliri olduğu için muhtemelen "trader"; AB mağaza sayfasında iletişim
-  bilgisi görünebilir
+- [x] **Trader (tüccar) beyanı** — 11 Aralık 2026'da yapıldı: hesap düzeyinde
+  "satıcı hesabı" (AdMob geliri nedeniyle), uygulama düzeyinde "Evet, geçerli",
+  Hizmet Şartları URL'si boş (sayfamız yok). Yasal ad/adres Google ödeme
+  profilinden geliyor; iletişim bilgileri "Uygulama desteği" bölümünde dünya
+  genelinde görünüyor
 - [ ] **Şubat 2027 kalite eşikleri** (bellek / kod optimizasyonu) — zamanı
   gelince Play Console → Android vitals'ta bellek uyarısı var mı bak
   (WebView + three.js). Aynı e-postadaki diğer maddeler bizi etkilemiyor:
