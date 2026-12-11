@@ -6,6 +6,18 @@
 > et, AdMob'u Play kaydına bağla. **"Google Play ile para kazanın → Başla"
 > (merchant hesabı) gerekmiyor** — IAP yok.
 >
+> **Alan adı geçişi (11 Aralık 2026): aldros.site → aldros.net** (GoDaddy, 5
+> yıl). Kod + notlar + site deposu güncellendi (Aldros-art `abfea76`, henüz
+> push edilmedi). **aldros.site'ı en az 1 yıl bırakma** — v1.0'ın içinde eski
+> gizlilik linki gömülü, netlify.toml onu 301 ile yeniye yönlendiriyor.
+> Sıra: (1) Netlify'a aldros.net ekle + GoDaddy DNS + HTTPS, aldros.site
+> alias kalsın → (2) Aldros-art push → (3) yeni adreslerin ve
+> `aldros.net/app-ads.txt`'nin açıldığını doğrula → (4) Play: gizlilik URL'si,
+> mağaza iletişim web sitesi, veri güvenliği silme URL'si (girildiyse) →
+> (5) AdMob: GDPR + ABD mesajlarındaki gizlilik URL'si, app-ads.txt yeniden
+> doğrula → (6) Google Cloud OAuth markalama (girildiyse) → (7) oyun 1.0.1
+> ile yeni URL'ler yayına girer. `climb.aldros.site` (ClimPub) taşınmadı.
+>
 > **28 Ekim (akşam):** Play Games projesi kuruldu (proje kimliği `891380815894`,
 > OAuth "In production", Android kimlik bilgisi Play imzalama SHA-1'i `66:EB:63:…`
 > ile). 32 başarım `-en.zip` ile içe aktarıldı (önce projeye Türkçe dili
@@ -245,9 +257,9 @@ Hafızada Pro abone yazıyor ama API reddediyor; kullanıcının kontrol etmesi 
 | AdMob Android Rewarded | `ca-app-pub-6482116152023017/3833875129` |
 | AdMob iOS App ID | `ca-app-pub-6482116152023017~3621532807` |
 | AdMob iOS Rewarded | `ca-app-pub-6482116152023017/8205801765` |
-| Gizlilik (TR / EN) | `https://aldros.site/panthop/gizlilik` · `/panthop/privacy` |
+| Gizlilik (TR / EN) | `https://aldros.net/panthop/gizlilik` · `/panthop/privacy` |
 | Gizlilik sürümü | `PRIVACY_VERSION = 2` ([js/storage.js](js/storage.js)) |
-| Geliştirici web sitesi | `https://aldros.site` (app-ads.txt buna bağlı) |
+| Geliştirici web sitesi | `https://aldros.net` (app-ads.txt buna bağlı; eskisi `aldros.site`, 301 ile yönleniyor) |
 | İletişim e-postası | `ozanyvz92@yandex.com` |
 | Site deposu | `C:\Users\only-\OneDrive\Documents\GitHub\Aldros-art` (Netlify) |
 

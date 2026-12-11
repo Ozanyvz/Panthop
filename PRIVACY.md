@@ -3,8 +3,8 @@
 > **Bu dosya politikanın kaynak metnidir.** Oyun içindeki onay ekranı bunun
 > kısa özetini gösterir; tam metin şu adreslerde yayınlanıyor:
 >
-> - TR: https://aldros.site/panthop/gizlilik
-> - EN: https://aldros.site/panthop/privacy
+> - TR: https://aldros.net/panthop/gizlilik
+> - EN: https://aldros.net/panthop/privacy
 >
 > Yayınlanan sayfalar **Aldros-art** deposunda:
 > `panthop/gizlilik.html` ve `panthop/privacy.html` (uzantısız adresler

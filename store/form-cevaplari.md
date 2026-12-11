@@ -49,7 +49,7 @@ kişisel tanımlayıcılar
 - Veriler aktarım sırasında şifreleniyor mu? → **Evet** (AdMob HTTPS kullanır)
 - Kullanıcı verilerinin silinmesini isteyebiliyor mu? → **Evet**
   - Oyun içi: Ayarlar → Veriler → İlerlemeyi Sıfırla
-  - Silme talebi URL'si (istenirse): `https://aldros.site/panthop/gizlilik`
+  - Silme talebi URL'si (istenirse): `https://aldros.net/panthop/gizlilik`
 
 > AdMob'un kendi "Data safety" rehber sayfası ara sıra güncelleniyor (ör. bazı
 > durumlarda "yaklaşık konum" da beyan ediliyor). Formu doldurmadan önce
@@ -86,8 +86,8 @@ içeriği değiştirmez.
 |---|---|
 | Uygulama adı | en-US: `Panthop: One Tap Jump` · tr-TR: `Panthop: Tıkla ve Zıpla` |
 | Kategori | Oyunlar → Arcade |
-| Gizlilik politikası | https://aldros.site/panthop/gizlilik |
-| **Geliştirici web sitesi** | https://aldros.site ← app-ads.txt için birebir bu |
+| Gizlilik politikası | https://aldros.net/panthop/gizlilik |
+| **Geliştirici web sitesi** | https://aldros.net ← app-ads.txt için birebir bu |
 | İletişim e-postası | ozanyvz92@yandex.com |
 | Ücret | Ücretsiz |
 
@@ -121,8 +121,8 @@ Play'deki IARC cevaplarının aynısı. Beklenen: **4+ veya 9+**
 | Alan | Değer |
 |---|---|
 | Bundle ID | `com.simpleonetap.panthop` |
-| Gizlilik politikası URL'si | https://aldros.site/panthop/gizlilik |
-| Destek URL'si | https://aldros.site |
+| Gizlilik politikası URL'si | https://aldros.net/panthop/gizlilik |
+| Destek URL'si | https://aldros.net |
 | Kategori | Oyunlar → Arcade |
 | Fiyat | Ücretsiz |
 | **EU DSA tüccar beyanı** | İlk gönderimde sorulur — bireysel geliştiriciyseniz "tüccar değilim" veya vergi bilgisi istenebilir |
@@ -137,7 +137,7 @@ Play'deki IARC cevaplarının aynısı. Beklenen: **4+ veya 9+**
 
 ## Sık takılınan yerler
 
-- **Geliştirici web sitesi ≠ aldros.site** olursa `app-ads.txt` görmezden
+- **Geliştirici web sitesi ≠ aldros.net** olursa `app-ads.txt` görmezden
   gelinir, reklam geliri düşer. İki mağazada da aynı yaz.
 - **Çocuk yaş grubu seçmek** Families politikasını tetikler; gizlilik
   politikasıyla çelişir ve AdMob tarafında ek yapılandırma ister.

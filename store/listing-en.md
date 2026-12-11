@@ -58,14 +58,14 @@ on the App Store too.
 |---|---|
 | Bundle / package id | `com.simpleonetap.panthop` |
 | Category | Games → Arcade (Play) / Games → Arcade, Action (App Store) |
-| Privacy policy (TR) | https://aldros.site/panthop/gizlilik |
-| Privacy policy (EN) | https://aldros.site/panthop/privacy |
-| Developer website | https://aldros.site |
+| Privacy policy (TR) | https://aldros.net/panthop/gizlilik |
+| Privacy policy (EN) | https://aldros.net/panthop/privacy |
+| Developer website | https://aldros.net |
 | Support e-mail | ozanyvz92@yandex.com |
 | Price | Free |
 | In-app purchases | None |
 | Contains ads | Yes (rewarded video, user-initiated) |
 
-> The developer website field must be exactly `aldros.site` — `app-ads.txt`
+> The developer website field must be exactly `aldros.net` — `app-ads.txt`
 > lives at its root and ad buyers match the two. If they differ, the file is
 > ignored and ad revenue drops.

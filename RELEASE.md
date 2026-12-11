@@ -53,8 +53,8 @@ Yapıldı:
 - Onay ekranındaki **"TAMAMINI OKU"** bağlantısı ve **Ayarlar → GİZLİLİK** satırı
   siteye gidiyor (her iki platformda da sistem tarayıcısında açılır)
 - URL'ler `i18n/tr.json` + `i18n/en.json` → `privacy.url`:
-  - TR: `https://aldros.site/panthop/gizlilik`
-  - EN: `https://aldros.site/panthop/privacy`
+  - TR: `https://aldros.net/panthop/gizlilik`
+  - EN: `https://aldros.net/panthop/privacy`
 - İletişim adresi: `ozanyvz92@yandex.com` (sitenin iletişim sayfasındaki adres)
 
 Senin yapacakların:
